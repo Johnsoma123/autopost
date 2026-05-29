@@ -1,0 +1,6 @@
+{
+  "name": "SocialPilot",
+  "description": "Automate social media postings with customizable scheduling and real-time analytics, featuring an AI copilot for caption optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
